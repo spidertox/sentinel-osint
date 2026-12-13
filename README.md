@@ -1,3 +1,20 @@
+<div align="center">
+
+![BreachSentinel Logo](assets/logo.svg)
+
+```text
+======================================================================================
+    /\_/\      ____                      _     ____             _   _            _
+   | [*] |    | __ ) _ __ ___  __ _  ___| |__ / ___|  ___ _ __ | |_(_)_ __   ___| |
+   | /|\ |    |  _ \| '__/ _ \/ _` |/ __| '_ \\___ \ / _ \ '_ \| __| | '_ \ / _ \ |
+    \ | /     | |_) | | |  __/ (_| | (__| | | |___) |  __/ | | | |_| | | | |  __/ |
+     \_/      |____/|_|  \___|\__,_|\___|_| |_|____/ \___|_| |_|\__|_|_| |_|\___|_|
+  [BreachSentinel v2.0.0]  Metadata-Only Telegram Threat Intel & Takedown Suite
+======================================================================================
+```
+
+</div>
+
 # BreachSentinel
 
 **BreachSentinel** Telegram par **public** breach/lookup bots, data-leak channels aur unke **private-group invite links** ko dhoondhta, network graph map karta, 0–100 risk score nikaalta aur takedown evidence packets banata hai — **strictly metadata-only**.
@@ -191,6 +208,15 @@ Termux par `sh run.sh <command>` aur Linux `.venv` me `python3 main.py <command>
 - **Intelligence & Search:** `/top [n] [min_score]`, `/invites [n]`, `/search QUERY`, `/detail NAME`, `/graph NAME`, `/changes`
 - **Takedown & Exports:** `/report NAME [standard|telegram|certin]`, `/bulkreport [n] [template]`, `/note NAME text`, `/watch NAME`, `/unwatch NAME`, `/watchlist`, `/ignore NAME`, `/unignore NAME`, `/ignored`, `/export [csv|json|html|all]`, `/backup`
 - **Keywords & ID:** `/keywords`, `/addkw WORD`, `/delkw WORD`, `/myid`
+
+### Default Scan Keywords (`keywords.txt`)
+```text
+breach, leak, leaked, dump, dumps, sql dump, db leak, database, combolist, combo,
+logs, stealer, redline, lumma, raccoon, fullz, exfiltrated, lookup, lookup bot,
+osint, dox, number info, sim info, vehicle info, aadhaar, pan card, voter id,
+passport, kyc, cdr, imei
+```
+Bot se `/addkw WORD` ya `/delkw WORD` chalakar aap keywords live add/remove kar sakte hain.
 
 ---
 

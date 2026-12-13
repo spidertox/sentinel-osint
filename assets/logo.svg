@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 190" width="820" height="190" role="img" aria-label="BreachSentinel Logo">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070d1f"/>
+      <stop offset="55%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#172554"/>
+    </linearGradient>
+    <linearGradient id="shield" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#e879f9"/>
+    </linearGradient>
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="60%" stop-color="#a5f3fc"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="820" height="190" rx="18" fill="url(#bg)" stroke="#1e3a8a" stroke-width="2"/>
+  <g opacity="0.16" stroke="#38bdf8" stroke-width="1">
+    <line x1="0" y1="38" x2="820" y2="38"/>
+    <line x1="0" y1="76" x2="820" y2="76"/>
+    <line x1="0" y1="114" x2="820" y2="114"/>
+    <line x1="0" y1="152" x2="820" y2="152"/>
+  </g>
+
+  <!-- Cyber Shield Emblem -->
+  <g transform="translate(46, 26)">
+    <path d="M64 4 L122 26 L122 72 C122 108 96 132 64 142 C32 132 6 108 6 72 L6 26 Z"
+          fill="#0b132b" stroke="url(#shield)" stroke-width="4"/>
+    <path d="M64 20 L106 36 L106 70 C106 96 88 115 64 123 C40 115 22 96 22 70 L22 36 Z"
+          fill="none" stroke="#38bdf8" stroke-width="1.8" opacity="0.55"/>
+    <!-- Radar / Sentinel Eye -->
+    <circle cx="64" cy="68" r="24" fill="none" stroke="#34d399" stroke-width="2.5"/>
+    <circle cx="64" cy="68" r="11" fill="#38bdf8"/>
+    <line x1="64" y1="36" x2="64" y2="48" stroke="#e879f9" stroke-width="2.5" stroke-linecap="round"/>
+    <line x1="64" y1="88" x2="64" y2="100" stroke="#e879f9" stroke-width="2.5" stroke-linecap="round"/>
+    <line x1="32" y1="68" x2="44" y2="68" stroke="#e879f9" stroke-width="2.5" stroke-linecap="round"/>
+    <line x1="84" y1="68" x2="96" y2="68" stroke="#e879f9" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+
+  <!-- Wordmark -->
+  <text x="200" y="88" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
+        font-size="48" font-weight="800" fill="url(#titleGrad)" letter-spacing="1.5">BreachSentinel</text>
+  <text x="202" y="122" font-family="system-ui, -apple-system, Segoe UI, sans-serif"
+        font-size="18" font-weight="600" fill="#cbd5e1">Metadata-Only Telegram Threat Intel, Live Bot Bar &amp; Takedown Suite</text>
+
+  <!-- Badges -->
+  <g transform="translate(202, 138)">
+    <rect width="84" height="26" rx="6" fill="#0f2942" stroke="#38bdf8" stroke-width="1"/>
+    <text x="42" y="17" text-anchor="middle" font-family="monospace" font-size="12" fill="#7dd3fc">v2.0.0</text>
+
+    <rect x="96" width="118" height="26" rx="6" fill="#0c2d24" stroke="#34d399" stroke-width="1"/>
+    <text x="155" y="17" text-anchor="middle" font-family="monospace" font-size="12" fill="#6ee7b7">Termux + Linux</text>
+
+    <rect x="226" width="132" height="26" rx="6" fill="#2a153a" stroke="#e879f9" stroke-width="1"/>
+    <text x="292" y="17" text-anchor="middle" font-family="monospace" font-size="12" fill="#f5d0fe">Metadata-Only</text>
+  </g>
+</svg>
