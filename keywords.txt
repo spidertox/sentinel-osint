@@ -1,0 +1,35 @@
+# High-signal search & evidence matching keywords (one per line, # = comment).
+# Core breach, dump & stealer terms
+breach
+leak
+leaked
+dump
+dumps
+sql dump
+db leak
+database
+combolist
+combo
+logs
+stealer
+redline
+lumma
+raccoon
+fullz
+exfiltrated
+
+# Lookup, OSINT & identity PII
+lookup
+lookup bot
+osint
+dox
+number info
+sim info
+vehicle info
+aadhaar
+pan card
+voter id
+passport
+kyc
+cdr
+imei
